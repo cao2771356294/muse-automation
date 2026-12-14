@@ -1,0 +1,10 @@
+.env
+*.pem
+*.key
+id_ed25519
+id_ed25519.pub
+a1-retry.log
+a1-retry.ok
+a1-retry.success.json
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*

@@ -1,0 +1,15 @@
+[Unit]
+Description=Oracle A1 free instance retry
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/oracle-a1-retry
+ExecStart=/home/ubuntu/oracle-a1-retry/oci-a1-retry.sh
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
