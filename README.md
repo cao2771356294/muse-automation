@@ -26,6 +26,22 @@
 
 ---
 
+## 仓库结构
+
+一个项目一个文件夹，后续新项目都按这个结构放：
+
+```text
+muse-automation/
+├── README.md            # 本文件：项目一览
+├── docs/                # 仓库文档（如何新增项目）
+├── _template/           # 新项目模板（复制改名即可）
+└── oracle-a1-retry/     # 甲骨文 A1 抢机脚本
+```
+
+新增项目看 [docs/add-new-project.md](docs/add-new-project.md)，每个项目必须附详细使用说明。
+
+---
+
 ## License
 
 MIT
